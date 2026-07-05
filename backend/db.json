@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "username": "john",
+      "email": "john@gamil.com",
+      "password": "john@123",
+      "id": "IGSA0EwzSbQ",
+      "age": 25,
+      "gender": "male"
+    },
+    {
+      "username": "karnan_sp_36963",
+      "email": "review@gmail.com",
+      "password": "123",
+      "id": "ixjPZL8GB64",
+      "age": 30,
+      "gender": "male"
+    },
+    {
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "321",
+      "id": "9BmZN7j0x-Y",
+        "age": 25,
+      "gender": "male"
+    },
+    {
+      "username": "john321",
+      "email": "review@gmail.com",
+      "password": "321",
+      "id": "XMySWeRr-wQ",
+      "age": 25,
+      "gender": "male"
+    },
+    {
+      "username": "karnan_sp_36963",
+      "email": "review@gmail.com",
+      "password": "1234",
+      "id": "YO_LhkBoQkM",
+      "age": 25,
+      "gender": "male"
+    }
+  ],
+  "products": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
